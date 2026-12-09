@@ -1,5 +1,7 @@
 # SentryWard
 
+Support the project on Ko-fi: https://ko-fi.com/otimitare
+
 Reveal what generated code tries to hide.
 
 SentryWard is a local-first CLI security sentinel for developers who build software with AI-generated code. Run `ward` or `ward watch`, keep coding, and SentryWard watches for meaningful security risks introduced by generated or manually written code.
